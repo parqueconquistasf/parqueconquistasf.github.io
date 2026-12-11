@@ -26,3 +26,10 @@ Menu reorganizado e aba Gráficos com seleção de variável, item e meses inici
 
 ## Versão 1.5
 Gráficos incorporados à página Comparativo, após as tabelas de receitas e despesas; removida a aba exclusiva.
+
+## Versão 1.6 — regra permanente da Central de Alertas
+- Não utilizar limites arbitrários de concentração, crescimento ou normalidade (por exemplo, 30% ou 20%). Só usar referências externas quando documentadas e aplicáveis.
+- Destacar déficit, redução de saldo, diferenças na conciliação aritmética e crescimento das despesas totais. Mostrar todos os aumentos de rubricas comparáveis em quadro separado, sem juízo de valor.
+- Não presumir zero para rubrica ausente. Calcular comparações pelo mês imediatamente anterior disponível, respeitando a ordem cronológica em data.js.
+- Para comparação orçamentária, cadastrar budgetExpenses no mês SOMENTE se houver orçamento mensal aprovado, comparável e documentado. Não estimar nem inventar valores.
+- Preservar a distinção entre fatos, limitações e conclusões de auditoria; não inferir irregularidade. Aplicar automaticamente os mesmos critérios aos novos meses.
