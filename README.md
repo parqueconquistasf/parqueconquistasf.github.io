@@ -33,3 +33,6 @@ Gráficos incorporados à página Comparativo, após as tabelas de receitas e de
 - Não presumir zero para rubrica ausente. Calcular comparações pelo mês imediatamente anterior disponível, respeitando a ordem cronológica em data.js.
 - Para comparação orçamentária, cadastrar budgetExpenses no mês SOMENTE se houver orçamento mensal aprovado, comparável e documentado. Não estimar nem inventar valores.
 - Preservar a distinção entre fatos, limitações e conclusões de auditoria; não inferir irregularidade. Aplicar automaticamente os mesmos critérios aos novos meses.
+
+## Versão 1.7
+Removida a aba Obras e taxas, preservando as rubricas e os lançamentos em Receitas, Despesas e Comparativo.
