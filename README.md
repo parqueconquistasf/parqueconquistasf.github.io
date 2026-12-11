@@ -1,0 +1,13 @@
+# Condomínio em Números
+
+Site estático, sem dependências externas. Abra index.html no navegador para testar.
+
+## GitHub Pages
+1. No GitHub, clique em + > New repository. Nome sugerido: condominio-em-numeros. Escolha Public apenas se concordar que os dados financeiros agregados serão públicos.
+2. Crie o repositório. Extraia o ZIP e envie os arquivos index.html, style.css, app.js, data.js e README.md para a raiz por Add file > Upload files. Não envie os PDFs originais.
+3. Clique em Commit changes.
+4. Em Settings > Pages, selecione Deploy from a branch, main, / (root) e Save.
+5. Aguarde a publicação e abra o endereço exibido na própria página Settings > Pages.
+6. Para atualizar, edite data.js e as opções do seletor em index.html; faça novo commit.
+
+O site não possui autenticação. Não publique informações de acesso restrito. Dados derivados dos demonstrativos de agosto e setembro/2026. Alertas são triagem e não conclusões de auditoria.
