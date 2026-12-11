@@ -36,3 +36,6 @@ Gráficos incorporados à página Comparativo, após as tabelas de receitas e de
 
 ## Versão 1.7
 Removida a aba Obras e taxas, preservando as rubricas e os lançamentos em Receitas, Despesas e Comparativo.
+
+## Versão 1.8
+Prévia de compartilhamento configurada com metadados Open Graph e compartilhamento.jpg para https://parqueconquista.github.io/. Publicar todos os arquivos na raiz. Se o endereço mudar, atualizar og:url e og:image no index.html.
