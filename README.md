@@ -14,3 +14,6 @@ O site não possui autenticação. Não publique informações de acesso restrit
 
 ## Versão 1.1
 Valores negativos em vermelho, despesas destacadas nos indicadores e detalhamento expansível dos lançamentos de despesas (data, documento, descrição quando disponível e valor). Todos os lançamentos foram conciliados com as rubricas dos demonstrativos. Para atualizar a versão instalada, substitua os cinco arquivos na raiz do repositório e confirme o commit.
+
+## Versão 1.2
+Foto da entrada na página Visão geral, com layout responsivo. Envie os arquivos extraídos deste ZIP à raiz do repositório GitHub Pages.
