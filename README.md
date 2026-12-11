@@ -11,3 +11,6 @@ Site estático, sem dependências externas. Abra index.html no navegador para te
 6. Para atualizar, edite data.js e as opções do seletor em index.html; faça novo commit.
 
 O site não possui autenticação. Não publique informações de acesso restrito. Dados derivados dos demonstrativos de agosto e setembro/2026. Alertas são triagem e não conclusões de auditoria.
+
+## Versão 1.1
+Valores negativos em vermelho, despesas destacadas nos indicadores e detalhamento expansível dos lançamentos de despesas (data, documento, descrição quando disponível e valor). Todos os lançamentos foram conciliados com as rubricas dos demonstrativos. Para atualizar a versão instalada, substitua os cinco arquivos na raiz do repositório e confirme o commit.
