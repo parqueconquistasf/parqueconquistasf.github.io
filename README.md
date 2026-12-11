@@ -17,3 +17,6 @@ Valores negativos em vermelho, despesas destacadas nos indicadores e detalhament
 
 ## Versão 1.2
 Foto da entrada na página Visão geral, com layout responsivo. Envie os arquivos extraídos deste ZIP à raiz do repositório GitHub Pages.
+
+## Versão 1.3
+Foto proporcional e compacta no cabeçalho da Visão geral. URLs de CSS e JavaScript versionadas para evitar cache antigo.
