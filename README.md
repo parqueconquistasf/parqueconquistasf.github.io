@@ -20,3 +20,9 @@ Foto da entrada na página Visão geral, com layout responsivo. Envie os arquivo
 
 ## Versão 1.3
 Foto proporcional e compacta no cabeçalho da Visão geral. URLs de CSS e JavaScript versionadas para evitar cache antigo.
+
+## Versão 1.4
+Menu reorganizado e aba Gráficos com seleção de variável, item e meses inicial/final. Zoom por botões ou roda do mouse, arraste, restauração e tabela de valores. A série usa automaticamente os meses disponíveis em data.js.
+
+## Versão 1.5
+Gráficos incorporados à página Comparativo, após as tabelas de receitas e despesas; removida a aba exclusiva.
